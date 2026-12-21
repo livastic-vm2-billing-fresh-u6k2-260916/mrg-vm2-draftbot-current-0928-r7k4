@@ -1,6 +1,3 @@
-merge_queue:
-  mode: serial
-
 queue_rules:
   - name: vm2 draftbot current revalidation
     batch_size: 1
